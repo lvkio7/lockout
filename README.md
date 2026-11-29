@@ -89,4 +89,4 @@ Ferramenta feita para estudo e para analisar **seus próprios servidores**.
 
 ---
 
-Feito por **Caio Santos** · [GitHub @lvkio7](https://github.com/lvkio7) · veja também o [requiem](https://github.com/lvkio7/requiem), meu framework de recon.
+Feito por **Caio Santos** · [GitHub @lvkio7](https://github.com/lvkio7) · veja também o [requ1em](https://github.com/lvkio7/requiem), meu framework de recon.
