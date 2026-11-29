@@ -24,11 +24,32 @@ Ele lê um log de autenticação do Linux (`/var/log/auth.log`), encontra tentat
 
 ## 🚀 Como usar
 
+### Opção 1: instalar como comando (recomendado)
+
+```bash
+pipx install git+https://github.com/lvkio7/lockout.git
+lockout -f /var/log/auth.log
+```
+
+Depois de instalado, o comando `lockout` funciona em **qualquer pasta**.
+
+> **Não tem o pipx?** Instale uma vez só:
+> - Linux / Mac: `python3 -m pip install --user pipx` e depois `python3 -m pipx ensurepath`
+> - Windows: `py -m pip install --user pipx` e depois `py -m pipx ensurepath`
+>
+> Feche e abra o terminal de novo para o comando começar a funcionar.
+
+Atualizar: `pipx upgrade lockout` · Remover: `pipx uninstall lockout`
+
+### Opção 2: clonar e rodar direto
+
 ```bash
 git clone https://github.com/lvkio7/lockout.git
 cd lockout
 python3 lockout.py -f samples/auth.log
 ```
+
+> Instalado com pipx? É só trocar `python3 lockout.py` por `lockout` nos exemplos abaixo.
 
 ### Opções
 
