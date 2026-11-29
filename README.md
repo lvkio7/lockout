@@ -1,5 +1,7 @@
 # 🔒 lockout
 
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-success) ![Blue Team](https://img.shields.io/badge/Blue%20Team-SOC-5ad7ff)
+
 **Detector de ataques de força bruta em logs SSH**, feito em Python, para rodar no terminal.
 
 Ele lê um log de autenticação do Linux (`/var/log/auth.log`), encontra tentativas de login que falharam e mostra quais IPs estão tentando invadir o servidor. Também avisa quando um IP que errou várias vezes **conseguiu entrar**, o que é um sinal claro de invasão.
@@ -87,4 +89,4 @@ Ferramenta feita para estudo e para analisar **seus próprios servidores**.
 
 ---
 
-Feito por **Caio Santos** · [GitHub @lvkio7](https://github.com/lvkio7)
+Feito por **Caio Santos** · [GitHub @lvkio7](https://github.com/lvkio7) · veja também o [requiem](https://github.com/lvkio7/requiem), meu framework de recon.
